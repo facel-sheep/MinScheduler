@@ -1,0 +1,9 @@
+[
+  {
+    "Id": "job3",
+    "JobType": "CleanupJob",
+    "IntervalSeconds": 7,
+    "Mode": 0,
+    "IsEnabled": true
+  }
+]

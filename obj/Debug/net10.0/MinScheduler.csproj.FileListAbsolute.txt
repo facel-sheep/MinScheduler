@@ -1,0 +1,14 @@
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\MinScheduler.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\MinScheduler.AssemblyInfoInputs.cache
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\MinScheduler.AssemblyInfo.cs
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\MinScheduler.csproj.CoreCompileInputs.cache
+D:\c#\MinScheduler\MinScheduler\bin\Debug\net10.0\MinScheduler.exe
+D:\c#\MinScheduler\MinScheduler\bin\Debug\net10.0\MinScheduler.deps.json
+D:\c#\MinScheduler\MinScheduler\bin\Debug\net10.0\MinScheduler.runtimeconfig.json
+D:\c#\MinScheduler\MinScheduler\bin\Debug\net10.0\MinScheduler.dll
+D:\c#\MinScheduler\MinScheduler\bin\Debug\net10.0\MinScheduler.pdb
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\MinScheduler.dll
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\refint\MinScheduler.dll
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\MinScheduler.pdb
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\MinScheduler.genruntimeconfig.cache
+D:\c#\MinScheduler\MinScheduler\obj\Debug\net10.0\ref\MinScheduler.dll
